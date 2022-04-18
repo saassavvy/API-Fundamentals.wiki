@@ -1,3 +1,5 @@
+All sources for [API Fundamentals 3-Part series on YouTube](https://www.youtube.com/watch?v=BUz6drUZfFU&list=PLfmpb21cbB-GYGxz5AwEZ8Q2oKC_Xv1q-)
+
 AltexSoft. “REST API: Key Concepts, Best Practices, and Benefits”, 04 Mar. 2022, https://www.altexsoft.com/blog/rest-api-design/.
 
 “APIs for Beginners - How to use an API (Full Course / Tutorial).” YouTube, uploaded by freeCodeCamp.org Dec 17 2019, https://www.youtube.com/watch?v=GZvSYJDk-us&ab_channel=freeCodeCamp.org.
